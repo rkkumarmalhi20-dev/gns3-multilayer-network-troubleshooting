@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# GNS3 project artefacts that should not be committed (large / contain device state)
+*.gns3project
+*.gns3
+project-files/
+*.vdi
+*.qcow2
+*.nvram

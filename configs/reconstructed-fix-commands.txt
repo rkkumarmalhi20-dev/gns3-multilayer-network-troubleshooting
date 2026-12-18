@@ -1,0 +1,34 @@
+# RECONSTRUCTED EXAMPLES - NOT DIRECTLY VISIBLE IN THE EVIDENCE
+# These commands were not captured in any screenshot. They show one standard way to reach the
+# state proven by the "after" screenshots. Do not read them as a record of what was typed.
+# Masks come from the topology labels (/27, /28, /26) and DHCP pools; show ip interface brief hides masks.
+
+### IOU1
+! Vlan4: the address is unchanged but its method changed NVRAM -> manual (E01 vs E08),
+! so the address was probably re-entered (INFERENCE). Only "no shutdown" is strictly required.
+interface Vlan4
+ ip address 201.68.57.126 255.255.255.224
+ no shutdown
+interface Vlan10
+ ip address 201.68.57.142 255.255.255.240
+ no shutdown
+
+### IOU2
+interface Ethernet0/1
+ switchport mode access
+ switchport access vlan 23
+interface Vlan23
+ ip address 201.68.57.158 255.255.255.240
+ no shutdown
+! DHCP pool: see observed-dhcp-pools.txt (result is visible in E11)
+
+### IOU3
+interface Ethernet0/2
+ switchport mode access
+ switchport access vlan 37
+interface Vlan29
+ no shutdown
+interface Vlan37
+ ip address 201.68.57.62 255.255.255.192
+ no shutdown
+! Pool_vlan29 network: see observed-dhcp-pools.txt (result is visible in E14)

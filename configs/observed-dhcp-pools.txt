@@ -1,0 +1,25 @@
+# Transcribed from screenshots (not a full config export).
+# Source: E03/E05 (before) and E11/E14 (after), "show running-config | sec dhcp".
+
+### IOU2 - BEFORE (E03): output empty
+
+### IOU2 - AFTER (E11)
+ip dhcp pool Pool_23
+ network 201.68.57.144 255.255.255.240
+ default-router 201.68.57.158
+
+### IOU3 - BEFORE (E05)
+ip dhcp pool Pool_vlan29
+ network 201.57.68.64 255.255.255.224
+ default-router 201.68.57.94
+ip dhcp pool Pool_vlan37
+ network 201.68.57.0 255.255.255.192
+ default-router 201.68.57.62
+
+### IOU3 - AFTER (E14)
+ip dhcp pool Pool_vlan29
+ network 201.68.57.64 255.255.255.224
+ default-router 201.68.57.94
+ip dhcp pool Pool_vlan37
+ network 201.68.57.0 255.255.255.192
+ default-router 201.68.57.62

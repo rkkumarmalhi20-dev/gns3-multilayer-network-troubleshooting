@@ -155,3 +155,4 @@ OSPF neighbour verification · CLI comparison · root-cause analysis
 ├── docs/{troubleshooting-report,fault-injection,screenshot-checklist,evidence-index}.md
 └── configs/{observed-dhcp-pools,reconstructed-fix-commands}.txt
 ```
+# gns3-multilayer-network-troubleshooting
